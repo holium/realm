@@ -1,5 +1,6 @@
 {
   "name": "@holium/trove",
+  "license": "MIT",
   "version": "0.1.0",
   "private": true,
   "main": "dist/holium-trove.cjs.js",

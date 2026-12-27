@@ -1,6 +1,7 @@
 {
   "private": true,
   "name": "realm-monorepo",
+  "license": "MIT",
   "workspaces": [
     "app",
     "shared",

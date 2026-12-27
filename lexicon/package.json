@@ -1,5 +1,6 @@
 {
   "name": "@holium/lexicon",
+  "license": "MIT",
   "private": true,
   "version": "0.1.0",
   "main": "dist/holium-lexicon.cjs.js",
