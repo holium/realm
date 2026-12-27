@@ -1,5 +1,6 @@
 {
   "name": "@holium/holium-com",
+  "license": "MIT",
   "version": "1.0.0",
   "private": true,
   "scripts": {

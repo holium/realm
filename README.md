@@ -71,3 +71,9 @@ For frontend development, make sure to:
 1. Install the ESLint extension in your editor of choice ([VSCode link](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)). The Prettier extension is not needed since we're using it as an ESLint plugin.
 2. Configure your editor to format on save so you don't have to run `yarn lint` manually ([VSCode instruction](https://code.visualstudio.com/updates/v1_6#_format-on-save)).
 3. Follow the [Frontend Style Guide](./.docs/FRONTEND.md).
+
+## License
+
+Realm is open source under the [MIT License](/LICENSE).
+
+The Rubik fonts in `app/assets/fonts` are third-party work under the [SIL Open Font License 1.1](https://openfontlicense.org).
